@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="form">
+        <label for="forum">
+            <input type="text" id="name" placeholder="Name">
+            <input type="email" id="email" placeholder="Email">
+            <input type="number" id="age" placeholder="Age">
+            <input type="text" id="country" placeholder="Country">
+        </label>
+    </div>
+
+    <label for="forum" id="forum-label">
+    <button id="send">Agregar</button>
+    <button id="open" onclick="openModal()">Open Modal</button>
+    </label>
+    <ul id="list"></ul>
+
+    <div  id="container-modal" class="container-modal">
+        <div id="modal">
+          <button onclick="closeModal()">X</button>
+        </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
